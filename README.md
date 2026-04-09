@@ -1,11 +1,11 @@
-This project explores multispectral satellite image classification using transfer learning
-and late-fusion architectures based on ConvNeXt backbones on the EuroSAT dataset.
+This project investigates multispectral satellite image classification on the EuroSAT dataset using transfer learning and late-fusion deep learning architectures based on ConvNeXt backbones.
 
-Implemented as part of a graduate-level deep learning project.
+The objective was to improve land-use classification performance by leveraging both RGB imagery and additional multispectral Sentinel-2 bands, including SWIR channels, through a dual-branch feature extraction and fusion pipeline.
 
-Developed in a team of three as part of a university deep learning project.
+Developed as part of a graduate-level deep learning project in a team of three students.
 
-My contributions included:
-- Multispectral late-fusion architecture implementation
-- Training / evaluation pipeline
-- Reproducibility and performance analysis
+My main contributions included:
+- Designing and implementing the multispectral late-fusion architecture using dual ConvNeXt-based feature extractors
+- Integrating RGB and SWIR spectral bands into a unified classification pipeline
+- Developing reproducible training, validation, and evaluation workflows for comparative model benchmarking
+- Conducting performance analysis and reproducibility experiments across multiple training configurations
